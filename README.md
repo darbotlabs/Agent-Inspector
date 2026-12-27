@@ -4,6 +4,14 @@ The Agent MCP Inspector is an advanced developer tool for testing, debugging, an
 
 ![Agent MCP Inspector Screenshot](https://raw.githubusercontent.com/darbotlabs/Agent-MCP-Inspector/main/mcp-inspector.png)
 
+## Documentation
+
+Start with the [documentation hub](docs/README.md) for the verified setup,
+quick-start, architecture, configuration, API/workflow, development, and
+troubleshooting guides. A dependency-free static preview is available at
+[`docs/index.html`](docs/index.html); Markdown remains the documentation source
+and fallback renderer.
+
 ## Architecture Overview
 
 The Agent MCP Inspector consists of two main components that work together:
